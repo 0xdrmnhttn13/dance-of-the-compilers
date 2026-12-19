@@ -1,7 +1,7 @@
 ---
 title: "The Shape of What Remains"
 date: 2026-12-19
-draft: true
+draft: false
 description: "On identity, artificial intelligence, and the things we are learning to live without."
 ---
 
